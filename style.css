@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+
+.today {
+    color: red;
+    font-weight: bold;
+}
+
+#calender {
+    margin-right: 5%;
+}
+
+.selected-date {
+    font-size: 15px;
+}
